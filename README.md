@@ -24,27 +24,6 @@ RelicSave сканирует файловую систему ПК, находи�
 2. Поместите файл в любую папку с правами на запись (например, на другой диск, флешку или в облачную директорию).
 3. Запустите relicsave.exe — программа автоматически просканирует диск и создаст рядом файл relicsave_vault.db при первом сохранении.
 
-Сборка из исходников / Build from Source
-
-Для самостоятельной компиляции потребуется установленный инструментарий Rust и Visual Studio C++ Build Tools (на Windows):
-bash
-
-Используйте код с осторожностью.
-
-git clone https://github.com/panikida/RelicSave.git
-
-cd RelicSave
-
-Поместите актуальный файл manifest.yaml из ludusavi-manifest в корень проекта (рядом с Cargo.toml) и выполните сборку:
-
-bash
-
-Используйте код с осторожностью.
-
-cargo build --release
-
-Готовый исполняемый файл будет создан по пути target/release/relicsave.exe.
-
 Автор / Author
 
 • GitHub: github.com/panikida
